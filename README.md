@@ -1,5 +1,5 @@
 # Human Motion Arxiv Daily
-> Updated on 2026-12-04. Showing papers from the last 7 days; full archive in `papers.json`, machine-readable recent data in `recent.json`.
+> Updated on 2026-12-05. Showing papers from the last 7 days; full archive in `papers.json`, machine-readable recent data in `recent.json`.
 
 ## Motion Generation
 
@@ -15,7 +15,6 @@
 | 2026-11-30 | [ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics](https://arxiv.org/abs/2611.34027) | Taewoo Kim, Seunghun Koh, Hyosup Shin, Sungho Jo |
 | 2026-11-30 | [Long-Term Composition of Human-Object Interactions](https://arxiv.org/abs/2611.40241) | Dayoung Gong, Minsu Cho, Gül Varol |
 | 2026-11-28 | [InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving](https://arxiv.org/abs/2611.38824) | Jack Yu, Jiangtao Hu,  Jamie, Leo Fung, Zhao Wang |
-| 2026-11-27 | [From Matching to Generation: Learning Hierarchical Semantic Motion IDs for Generative Text-to-Motion Retrieval](https://arxiv.org/abs/2611.36827) | Yizhou Chen, Guangtao Lyu, Chenghao Xu, Jiexi Yan, Yanhua Yang |
 
 ## Human-Scene Interaction (HSI)
 
@@ -89,23 +88,3 @@
 | 2026-11-29 | [RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts](https://arxiv.org/abs/2611.39179) | Kuancheng Wang, Seungho Yeom, Yuheng Zhi, Nikhil Shinde, Sainan Liu, Michael Yip |
 | 2026-11-28 | [Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?](https://arxiv.org/abs/2611.38808) | Sahar Salimpour, Murtaza Hazara |
 | 2026-11-28 | [Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.38725) | Li-Jun Zhao, Haowen Xiao, Haoqian Wang, Bairan Zhang, Shizhe Zhang, Zhen-Duo Chen, Xin-Shun Xu, Wanhua Li |
-| 2026-11-27 | [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](https://arxiv.org/abs/2611.37948) | Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu, Xi Chen, Sicheng Xu, Xingyuming Liu, Qingwen Yang, Huizhi Liang, Lingyu Kong, Zili Lin, Huanshuo Dong, Zhiyan Zhang, Qixiu Li, ZhiYuan Feng, Yuchen Lin, Yizhong Zhang, Hao Chen, Lijun Sun, Chenren Xu, Ziqing GU, Xin Jin, Baining Guo, Jiaolong Yang |
-| 2026-11-27 | [Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving](https://arxiv.org/abs/2611.37909) | Daniel Dauner, Maximilian Igl, Peter Karkus, Kashyap Chitta, Lan Feng, Yuxiao Chen, Alexander Naumann, Jef Packer, Andreas Geiger, Boris Ivanovic, Marco Pavone |
-| 2026-11-27 | [Parvulus: A 10M-Scale World Action Model for Robot Manipulation](https://arxiv.org/abs/2611.37870) | Abdullah Ali Sivas, Peter Cho-Ho Lam, Zirui Zhou, Yong Zhang |
-| 2026-11-27 | [ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision](https://arxiv.org/abs/2611.37854) | Cao Zhuo, Zhang Yingsheng, Qi Zekun, Chen Xuchuan, Li Zekai, Liu Dairu, Yu Ruixi, Niu Luyang, Wang He, Yi Li |
-| 2026-11-27 | [Metric-VLA: Closing the Loop Between 3D Object Pose and Action](https://arxiv.org/abs/2611.37830) | Weihang Li, Junwen Huang, Muayad Chalabi, Yuan Feng, Yuming Li, Junsheng Ding, Yuan Tian, Can Lin, Slobodan Ilic, Benjamin Busam |
-| 2026-11-27 | [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799) | Haihong Hao, Hui Zhu, Tingda Zhuang, Wenwen Luo, Chen Liang, Lei Chen, Mingfei Han, Xiaojun Chang, Zhihui Li |
-| 2026-11-27 | [Reinforcement Learning for VLAs Requires Updating Only a Single Layer](https://arxiv.org/abs/2611.37735) | Yueru Jia, Perry Dong, Dorsa Sadigh, Chelsea Finn, Shanghang Zhang |
-| 2026-11-27 | [M-WAM: Motion-Centric World Action Model](https://arxiv.org/abs/2611.37674) | Guangyang Wu, Dingyi Zhao, Xiaohong Liu, Xiufeng Song, Qi Li, Qiuhong Shen, Guangzhao Li, Yueming Lyu, Guangtao Zhai, Xinchao Wang |
-| 2026-11-27 | [How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents](https://arxiv.org/abs/2611.37509) | Gang Yang, Nigel Jian Wei Goh, Shuo Sun, Christina Dao Wen Lee, Xinru Wang, Alok Prakash, Chee Leong Teo, Marcelo H. Ang, Thomas W. Malone |
-| 2026-11-27 | [CMC-WAM: Causal Mechanism Coupling for World Action Models](https://arxiv.org/abs/2611.37450) | Yao Zhou, Fengge Wu, Changwen Zheng, Wenwen Qiang |
-| 2026-11-27 | [CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation](https://arxiv.org/abs/2611.37396) | Ningze Sun, Roya Firoozi |
-| 2026-11-27 | [What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience](https://arxiv.org/abs/2611.37301) | Jintao Kong, Yingnan Guo, Zedong Chu, Mu Xu, Weihuang Chen, Hongbin Sun |
-| 2026-11-27 | [ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos](https://arxiv.org/abs/2611.37282) | Qiushen Pan, Haoming Zhao, Chen Lin, Song Ran, Ruicheng Zhong |
-| 2026-11-27 | [Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space](https://arxiv.org/abs/2611.37278) | Zizhe Wang, Jianing Li, Yao Zhu, Yunjian Zhang, Mengyi Yan, Jingzheng Li, Yi Huang, Jia Deng |
-| 2026-11-27 | [Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation](https://arxiv.org/abs/2611.37211) | Christian Bianchi, Mehdi Amlal, Alessio Palma, Matteo Gioia, Edoardo Ensoli, Alessio Sampieri, Andrea Roberti, Fabio Galasso, Luca Franco |
-| 2026-11-27 | [Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation](https://arxiv.org/abs/2611.37173) | Ji Pei |
-| 2026-11-27 | [TEEM: Task-Guided Event Evidence Memory for Long-Horizon Manipulation](https://arxiv.org/abs/2611.37109) | Bang Hu, Jiacheng Liu, Ping Chen, Fan Zhang, Wei Cao |
-| 2026-11-27 | [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041) | Shilin Ma, Mu Lin, Chubin Zhang, Deyi Zhu, Geyi Fan, Jingqi Tian, Changyuan Wang, Xulong Bai, Xuantang Xiong, Yansong Tang |
-| 2026-11-27 | [MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation](https://arxiv.org/abs/2611.37034) | Wen Xiao, Shihao Zhou, Jian Qiao, Wenyuan Sheng, Feng Yan, Jialong Peng, Yuxin Liu, Haozheng Wang, Lin Ma, Chao Yang |
-| 2026-11-27 | [Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025) | Xinzhe Chen, Liangming Zhao, Xinyi Jiang, Shaozheng Zheng, Xue Ren, Qiongjie Cui, Zeyang Liu, Xingyu Chen, Xuguang Lan |
