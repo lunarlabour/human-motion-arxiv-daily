@@ -1,5 +1,5 @@
 # Human Motion Arxiv Daily
-> Updated on 2026-12-05. Showing papers from the last 7 days; full archive in `papers.json`, machine-readable recent data in `recent.json`.
+> Updated on 2026-12-06. Showing papers from the last 7 days; full archive in `papers.json`, machine-readable recent data in `recent.json`.
 
 ## Motion Generation
 
@@ -14,7 +14,6 @@
 | 2026-12-01 | [ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation](https://arxiv.org/abs/2612.00865) | Lorenzo Mandelli, Mirko Bicchierai, Sergio Escalera, Stefano Berretti, Meysam Madadi |
 | 2026-11-30 | [ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics](https://arxiv.org/abs/2611.34027) | Taewoo Kim, Seunghun Koh, Hyosup Shin, Sungho Jo |
 | 2026-11-30 | [Long-Term Composition of Human-Object Interactions](https://arxiv.org/abs/2611.40241) | Dayoung Gong, Minsu Cho, Gül Varol |
-| 2026-11-28 | [InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving](https://arxiv.org/abs/2611.38824) | Jack Yu, Jiangtao Hu,  Jamie, Leo Fung, Zhao Wang |
 
 ## Human-Scene Interaction (HSI)
 
@@ -86,5 +85,3 @@
 | 2026-11-29 | [Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction](https://arxiv.org/abs/2611.39249) | Ahmet Berke Gokmen, Atakan Topcu, Fiona Ryan, Yutong Bai, Sergey Levine, Trevor Darrell |
 | 2026-11-29 | [ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://arxiv.org/abs/2611.39194) | Junli Ren, Kaixiang Yao, Junfeng Long, Tao Huang, Huayi Wang, Yuxiao Chen, Wenhao Ding, Yan Wang, Wenjie Luo, Boris Ivanovic, Ping Luo, Masayoshi Tomizuka, Pieter Abbeel, Marco Pavone, Yuxin Chen, Ran Tian |
 | 2026-11-29 | [RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts](https://arxiv.org/abs/2611.39179) | Kuancheng Wang, Seungho Yeom, Yuheng Zhi, Nikhil Shinde, Sainan Liu, Michael Yip |
-| 2026-11-28 | [Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?](https://arxiv.org/abs/2611.38808) | Sahar Salimpour, Murtaza Hazara |
-| 2026-11-28 | [Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.38725) | Li-Jun Zhao, Haowen Xiao, Haoqian Wang, Bairan Zhang, Shizhe Zhang, Zhen-Duo Chen, Xin-Shun Xu, Wanhua Li |
