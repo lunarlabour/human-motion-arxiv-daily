@@ -5,11 +5,14 @@
 
 | Updated | Title | Authors |
 | --- | --- | --- |
+| 2026-12-08 | [MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders](https://arxiv.org/abs/2612.07664) | Riku Takahashi, Ryugo Morita, Stanislav Frolov, Brian Bernhard Moser, Ko Watanabe, Andreas Dengel, Jinjia Zhou, Kaede Shiohara |
+| 2026-12-08 | [MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation](https://arxiv.org/abs/2612.13372) | Ruizhang Xu, Yunqi Zhao, Zhongyuan Hu, Jun Dong, Jiazhi Shu, Lijie Guo, Ronghui Li, Jie Guo, Di Kang, Linchao Bao, Xiu Li |
+| 2026-12-08 | [Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror](https://arxiv.org/abs/2612.13074) | Chathushka Ranasinghe, Charith Premachandra, U-Xuan Tan |
+| 2026-12-08 | [UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation](https://arxiv.org/abs/2612.12298) | Md Mubtasim Ahasan, Pranjal Kumar Nandi, Aman Chadha, Amin Ahsan Ali, Md Mofijul Islam, A K M Mahbubur Rahman |
 | 2026-12-07 | [MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding](https://arxiv.org/abs/2612.11000) | Wenhao Shen, Hao Wang, Nanjie Yao, Shanshan Zhao, Qing-Guo Chen, Weihua Luo, Guosheng Lin |
 | 2026-12-07 | [PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion](https://arxiv.org/abs/2612.10992) | Dohun Lim, Sungchan Kim |
 | 2026-12-07 | [3D Human Motion Differencing](https://arxiv.org/abs/2612.10465) | Shiyao Xu, Benedetta Liberatori, Nikos Athanasiou, Gül Varol, Paolo Rota |
 | 2026-12-05 | [Pair2Scene: Training-Free Composition of Diffusion Priors for Multi-Person Motion Synthesis](https://arxiv.org/abs/2612.08901) | Hyunsoo Lee, Jonghyun Choi |
-| 2026-12-04 | [MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders](https://arxiv.org/abs/2612.07664) | Riku Takahashi, Ryugo Morita, Stanislav Frolov, Brian Bernhard Moser, Ko Watanabe, Andreas Dengel, Jinjia Zhou, Kaede Shiohara |
 | 2026-12-04 | [Timeline as Interface: Unified Text--Motion Generation and Understanding with Temporal Precision](https://arxiv.org/abs/2612.06805) | Rong Ou, Baoze Du, Ye Tian, Ruoli Dai, Lei Han, Renjing Xu |
 | 2026-12-04 | [BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects](https://arxiv.org/abs/2612.08389) | Yusu Fang, Zhenyu Wei, Jingze Zhang, Jingya Wang, Baoxiong Jia, Siyuan Huang |
 | 2026-12-03 | [MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions](https://arxiv.org/abs/2612.05191) | Yuwei Gui, Shuai Yuan, Siyuan Meng, Wenhao Cui, Ruibing Hou, Bingpeng Ma, Shiguang Shan |
@@ -28,6 +31,26 @@
 
 | Updated | Title | Authors |
 | --- | --- | --- |
+| 2026-12-08 | [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645) | Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal, Hemang Jain, Ponnurangam Kumaraguru |
+| 2026-12-08 | [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](https://arxiv.org/abs/2612.13613) | Chen Wu, Amirhossein Nourian, Yubai Wei, Hashem Haghbayan |
+| 2026-12-08 | [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611) | Zijing Hu, Fengda Zhang, Kesen Zhao, Jiachun Pan, Mingze Zhou, Weijia Wu, Kun Kuang |
+| 2026-12-08 | [FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling](https://arxiv.org/abs/2612.13580) | Lin Yao |
+| 2026-12-08 | [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13532) | Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu, Yupeng Zheng, Yizhou Hong, Zhiwei Yang, Shuicheng Yan, Si Liu, Wenchao Ding |
+| 2026-12-08 | [CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](https://arxiv.org/abs/2612.13474) | Hangtian Hu, Zhekai Wang, Hongcheng Wang, Yan Shen, Shutian Zheng, Jiafeng Xu, Xiaoqi Li, Nuowei Han, Shui Jie, Ruihai Wu, Hao Dong |
+| 2026-12-08 | [LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](https://arxiv.org/abs/2612.13438) | Daojie Peng, Pei Liu, Nan Zheng, Zheng Li, Lang Zhang, Mingyue Feng, Yaonong Wang, Jun Ma |
+| 2026-12-08 | [PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding](https://arxiv.org/abs/2612.13404) | Guoyang Xia, Kun Peng, Zeyu Liao, Chenbo Lü, Haofu Yu, Shuwen Zhang, Yueyan Li, Haibo Wang, Dapeng Li, Zundi Ke, Mengke Cui, Guanlin Li, Hongjin Ji, Luoyang Sun, Fengfa Li, Lei Ren, Xiaojie Wang, Caixia Yuan, Fangxiang Feng |
+| 2026-12-08 | [What Do Continual World Action Models Actually Forget?](https://arxiv.org/abs/2612.13298) | Vishal Thengane, Bin Zhu, Xilu Wang, Yunpeng Li, Son Lam Phung, Abdesselam Bouzerdoum, Xiatian Zhu, Shengfeng He |
+| 2026-12-08 | [Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training](https://arxiv.org/abs/2612.13296) | Sibo Tian, Chang Liu, Minghui Zheng, Xiao Liang |
+| 2026-12-08 | [WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis](https://arxiv.org/abs/2612.13258) | Junshu Pan, Zhixiang Zhou, Xingyu Hu, Wenhan Wang, Kejia Bian, Xiaoyang Yuan, Ji Zhao, Yuanshi Wang, Zongkai Liu, Ningxin Hu, Tiancheng Yu, Tiancheng Han, Jiayin Chen, Kaipeng Zhang, Bin Fu, Tianxing Chen, Yu Qiao, Qiaosheng Zhang, Wenqi Shao |
+| 2026-12-08 | [PhysGuide: Steering Robotic Actions through Active Physical Perception](https://arxiv.org/abs/2612.13239) | Xiyu Zhu, Yunfan Lou, Boxian Yao, Weile Li, Zinuo Jin, Xuan Han, Zhibo Pang |
+| 2026-12-08 | [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192) | Xin Long, Yue Cao, Ziyue Zhang, Guanqiu Guo, Chuan Yan, Haojia Gao, Zhuo Zou, Xueqian Wang, Bokui Chen |
+| 2026-12-08 | [ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models](https://arxiv.org/abs/2612.13170) | Changhao Ju, Donghai Hong, Yangbo Bian, Yaodong Yang, Juntao Dai, Jiaming Ji, Boyuan Chen |
+| 2026-12-08 | [vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120) | Alex He, Andy Luo |
+| 2026-12-08 | [AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981) | Yucong Wang, Zichen Yan, Yichao Gao, Rui Huang, Shen'ao Wang, Lidong Li, Lin Zhao |
+| 2026-12-08 | [Structured Experience Distillation for VLA Self-Improvement](https://arxiv.org/abs/2612.12927) | Yuchen Yang, Yue Wu, Shilin Zhang, Wenhao Wu, Xinyi Xie, Rui Wang, Pichao Wang, Junyan Wang, Zhenhong Sun, Zhi Wang |
+| 2026-12-08 | [PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies](https://arxiv.org/abs/2612.12919) | Dongting Li, Zipeng Ye, Yuchen Xie |
+| 2026-12-08 | [Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews](https://arxiv.org/abs/2612.12911) | Junn Jeh Tee, Huqing Shen, Chun Yuan |
+| 2026-12-08 | [RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model](https://arxiv.org/abs/2612.12818) | Zhiyuan Zhang, Jiaming Liang, Yuxin He, Junyu Shi, Zhengjie Zhang, Yong Sun, Yiqin MA, Danqi Yan, Linzhu Yue, Qiang Nie |
 | 2026-12-07 | [UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656) | Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi, Xiaoyi Pang, Quanxin Shou, Ziyu Wang, Bohai Gu, Haodong Wang, Guoxin Zhang, Pengfei Wan, Song Guo |
 | 2026-12-07 | [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](https://arxiv.org/abs/2612.11628) | Bin Wang, Xinyi Chen, Mengchen Ma, Pingrui Zhang, Weipeng Zhong, Xiaoxu Xu, Jingli Lin, Shuai Yang, Jiafei Cao, Jingbo Wang, Kailin Li, Weinan Zhang |
 | 2026-12-07 | [GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation](https://arxiv.org/abs/2612.11564) | Yohan Abeysinghe, Gershom Seneviratne, Jianyu An, Dinesh Manocha |
