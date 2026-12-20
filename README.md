@@ -1,5 +1,5 @@
 # Human Motion Arxiv Daily
-> Updated on 2026-12-19. Showing papers from the last 7 days; full archive in `papers.json`, machine-readable recent data in `recent.json`.
+> Updated on 2026-12-20. Showing papers from the last 7 days; full archive in `papers.json`, machine-readable recent data in `recent.json`.
 
 ## Motion Generation
 
@@ -19,7 +19,6 @@
 | 2026-12-14 | [SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots](https://arxiv.org/abs/2612.21790) | Chengqun Yang, Fulong Liu, Liang Xu, Tengjie Zhu, Xuefeng Lu, Fei Shi, Siyuan Fan, Weijie Dong, Yao Mu, Yichao Yan |
 | 2026-12-13 | [Seeing Is Not Repairing: Benchmarking Feedback for 3D Programs](https://arxiv.org/abs/2612.20801) | Wenjia Jiang, Anqi Li, Xin Zhao, Zhixue Song, Chenru Wang, Boyan Han, Xu Yang, Xiaoke Zhu, Wanyuan Wang, Zhou Yang |
 | 2026-12-13 | [PocketTAKE: Directing Whole-Body Motion in the Palm of Your Hand](https://arxiv.org/abs/2612.20783) | Peidong He, Tianjiao Gai, Hongliu Yu |
-| 2026-12-12 | [Neural Motion Path: A Path-Based Authoring System for Pre-Rendered Character Animation](https://arxiv.org/abs/2612.19929) | Jiwon Yi, Yoonsang Lee |
 
 ## Human-Scene Interaction (HSI)
 
