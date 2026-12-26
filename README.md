@@ -1,5 +1,5 @@
 # Human Motion Arxiv Daily
-> Updated on 2026-12-25. Showing papers from the last 7 days; full archive in `papers.json`, machine-readable recent data in `recent.json`.
+> Updated on 2026-12-26. Showing papers from the last 7 days; full archive in `papers.json`, machine-readable recent data in `recent.json`.
 
 ## Motion Generation
 
@@ -93,23 +93,3 @@
 | 2026-12-21 | [Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence](https://arxiv.org/abs/2612.34257) | Haoxiang Ren, Yifei Sheng, Haonan Wang, Runjie Xu, Nan Tang, Botao Zhang, Junyin Ye, Xiang Yang, Suyao Shou, Ning Lv, Yirui Chen, Bowen Lu, Kaiqiang Tang, Fan-Ming Luo, Haoxin Lin, Yang Yu |
 | 2026-12-21 | [VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference](https://arxiv.org/abs/2612.34230) | Xinyao Wang, Shiyu Huang, Xueqi Li, Qi Liu, Shirui Zhao, Hongyi Wang, Yuan Xie |
 | 2026-12-21 | [Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery](https://arxiv.org/abs/2612.34207) | Junyu Long, Weiyu Guo, Ziyang Rao, Yiren Zhao, Guoying Sun, Chenyang Jiang, Jianyu Chen, Yandong Guo, Jingyong Su |
-| 2026-12-18 | [Refusal Does Not Reliably Generalize When Models Are Embodied](https://arxiv.org/abs/2612.31228) | Christopher Leet, Achyutha Menon, Anton de la Fuente, Joshua Holder, Sven Koenig, Tzu Kit Chan, Jay Chooi |
-| 2026-12-18 | [Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models](https://arxiv.org/abs/2612.30686) | Bofang Jia, Kai Tang, Yingqi Zheng, Wei Xiao, Haichao Liu, Zhenyu Wu, Xinyang Song, Yuquan Xue, Ziwei Wang |
-| 2026-12-18 | [Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs](https://arxiv.org/abs/2612.30683) | Hua Hu, Zikang Zhou, Chengtai Cao, Peiliang Li, Xiaozhi Chen, Jianping Wang |
-| 2026-12-18 | [Can Action-Free Vision Mislead World-Action Models?](https://arxiv.org/abs/2612.30659) | Zihang Lyu, Rui Zhang, Feng Ye, Zhuoyuan Li, Rui Zhao, Hanwei Zhu, Wenrui Li, Kin-Man Lam, Cong Zhang |
-| 2026-12-18 | [The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success](https://arxiv.org/abs/2612.30564) | Kübra Karacan, Lingyun Chen, Sami Haddadin |
-| 2026-12-18 | [ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2612.30528) | Xinyuan Yuan, Yangbo Feng, Wandong Zhang, Kailun Yang, Zhao Chen, Yukun Zuo |
-| 2026-12-18 | [Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models](https://arxiv.org/abs/2612.30380) | Zhaoyang Shi, Xin Zhou, Xinzhu Dong, Miao Jin, Wuxuan Gong, Chen Wei, Xiaobo Liu, Jitong Huo, Pengbo Wang, Weiran Xu |
-| 2026-12-18 | [Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation](https://arxiv.org/abs/2612.30370) | Yanzhe Chen, Zechen Bai, Zhijun Cao, Yiqi Lin, Guoqiang Liang, Kevin Yuchen Ma, Mike Zheng Shou |
-| 2026-12-18 | [CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models](https://arxiv.org/abs/2612.30283) | Wei Chai, Jiahao Zhu, Hongqing Liu, Di Wu, Xuetao Xing, Huaxia Xia |
-| 2026-12-18 | [CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies](https://arxiv.org/abs/2612.30271) | Zhengxian Huang, Wenjun Zhu, Richeng Jin, Wenyuan Xu, Xiaoyu Ji |
-| 2026-12-18 | [R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs](https://arxiv.org/abs/2612.30211) | Tian Zhang, Jiachun Shi, Hongrui Ye, Yusen Wang, Zengmao Wang, Qingping Zheng, Kaixuan Zhou, Chen Zhao, Yu Wu, Yadong Shao, Honglin Li, Rui Huang, Tao Chen |
-| 2026-12-18 | [Dexterous In-Hand Reorientation via Proprioceptive World Action Model](https://arxiv.org/abs/2612.30207) | Zitong Feng, Jiayi Chen, Jiangran Lyu, Li Yi, He Wang |
-| 2026-12-18 | [Harnessing Frontier Models for Closed-Loop Driving](https://arxiv.org/abs/2612.30158) | Rodrigue de Schaetzen, Adam Sigal, Xingcheng Zhou, Dmitriy Rivkin, Edoardo Palladin, Roger Girgis, Luke Rowe, Liam Paull, Mario Bijelic, Felix Heide |
-| 2026-12-18 | [RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications](https://arxiv.org/abs/2612.30140) | Hui Li, Xiaoming Wu, Yao Fu, Baixin Lu, Hui Zhang, Chaofeng Sha, Xin Peng, Zhen Dong |
-| 2026-12-18 | [One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning](https://arxiv.org/abs/2612.30083) | Lang Qin, Jingwen Li, Xiang Wang, Juan Gabriel Kostelec, Christos Sourmpis, Axel Laborieux, Xiaowen Dong, Qinghai Guo |
-| 2026-12-18 | [RoLT: Robot Learning with Text](https://arxiv.org/abs/2612.30082) | Zhipeng Cai, Shugao Ma, Xitong Yang, Beibei Liu, Sizhe An, Robert Wang, Jakob Julian Engel |
-| 2026-12-18 | [TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models](https://arxiv.org/abs/2612.30045) | Chaoyi Liu, Kaiyue Chen, Junlai Li, Rongxuan Zhang, Tianjian Xu, Qin Huang, Hao Su, Rui Chen, Jing Xu |
-| 2026-12-18 | [EventVLA: Where Actions Meet the World](https://arxiv.org/abs/2612.29910) | Dian Zhou, Yipeng Tang |
-| 2026-12-18 | [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](https://arxiv.org/abs/2612.29886) | Hongxiao Yu, Tianyi Yan, Zhenxin Zhu, Bing Wang, Guang Chen, Hangjun Ye, Lue Fan, Zhaoxiang Zhang |
-| 2026-12-18 | [DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs](https://arxiv.org/abs/2612.29869) | Zhibo Zhang, Dongming Han, Changhong He, Jiahao Xie, Si Liu, Huaxia Xia, Xuetao Xing |
